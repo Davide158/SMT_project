@@ -1,5 +1,5 @@
 from z3 import *
-
+#Componenti del gruppo per il progetto:Davide Pintau 60/73/65346
 def print_solution(model, numbers, length, indices, operators, results, distance):
     # Recupero l'indice del primo numero scelto
     start_index = model[indices[0]].as_long()
